@@ -1,1 +1,1 @@
-# airlines-project
+**a powerful powerbi dashboard that gives a insights about an airline data representing multiple features like Source & Destination City, Arrival & Departure Time, Duration & Price of the flight etc.**
